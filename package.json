@@ -1,0 +1,27 @@
+{
+  "name": "fxpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key ECB & 200+ currency FX converter, ISO 4217 minor-unit rounding, 30d realized FX volatility, and official US Treasury yields & reporting rates via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "fxpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "forex",
+    "currency-converter",
+    "ecb-rates",
+    "us-treasury-yields",
+    "iso-4217",
+    "fx-volatility",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
