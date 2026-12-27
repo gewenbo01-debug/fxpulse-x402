@@ -1,5 +1,7 @@
 # FxPulse x402 · 实时多源汇率与美债利率 MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-fxpulse-x402-f287319d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-fxpulse-x402-f287319d)
+
 Zero-API-key ECB & 200+ currency FX converter, ISO 4217 minor-unit rounding, realized FX volatility history, and official US Treasury average interest rates & reporting exchange rates via Base USDC x402 & Streamable HTTP/stdio MCP.
 
 ## Links
